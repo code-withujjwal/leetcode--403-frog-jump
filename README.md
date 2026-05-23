@@ -1,11 +1,11 @@
-# 🐸 LeetCode 403 — Frog Jump
+ LeetCode 403 — Frog Jump
 
 ## 🔗 Problem Link
 https://leetcode.com/problems/frog-jump/
 
 ---
 
-# 📌 Problem Statement
+ Problem Statement
 
 A frog is crossing a river.
 
